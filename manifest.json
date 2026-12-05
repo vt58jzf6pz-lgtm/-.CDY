@@ -1,0 +1,19 @@
+{
+  "name": "VORTEX.IO",
+  "short_name": "Vortex IO",
+  "description": "Динамичная аркадная .io игра на арене",
+  "start_url": "https://vt58jzf6pz-lgtm.github.io/Rider_CDY/",
+  "scope": "https://vt58jzf6pz-lgtm.github.io/Rider_CDY/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%230b0f17'/%3E%3Ccircle cx='256' cy='256' r='132' fill='none' stroke='%2338bdf8' stroke-width='28'/%3E%3Ccircle cx='256' cy='256' r='54' fill='%2338bdf8'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
